@@ -8,110 +8,190 @@
   :root { --fg:#111; --muted:#555; --line:#ddd; --bg:#fff; }
   @media (prefers-color-scheme: dark) { :root { --fg:#eee; --muted:#aaa; --line:#333; --bg:#111; } }
   body { margin:0; background:var(--bg); color:var(--fg); font-family:-apple-system, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; line-height:1.7; word-break:keep-all; }
-  main { max-width:720px; margin:0 auto; padding:32px 16px 64px; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
   h1 { font-size:1.6rem; letter-spacing:.02em; margin:0 0 4px; }
   h2 { font-size:1.15rem; margin:36px 0 8px; padding-top:16px; border-top:1px solid var(--line); }
+  h3 { font-size:1rem; margin:20px 0 6px; }
   p, li { font-size:.98rem; }
   .muted { color:var(--muted); font-size:.9rem; }
+  .box { border:1px solid var(--line); padding:12px 16px; }
   .table { overflow-x:auto; }
-  table { border-collapse:collapse; width:100%; min-width:560px; font-size:.9rem; }
+  table { border-collapse:collapse; width:100%; min-width:640px; font-size:.88rem; }
   th, td { border:1px solid var(--line); padding:8px; vertical-align:top; text-align:left; }
   th { white-space:nowrap; }
-  a { color:inherit; }
+  a { color:inherit; word-break:break-all; }
 </style>
 </head>
 <body>
 <main>
 <h1>LOOKOUT 개인정보처리방침</h1>
-<p class="muted">운영자: 코지샌드 · 시행일 2026년 11월 10일</p>
+<p class="muted">운영자: 코지샌드 · 시행일 2026년 12월 14일</p>
 
-<p>LOOKOUT(이하 "앱")은 오늘 날씨와 사용자의 체형에 맞는 옷을 추천하는 앱입니다. 앱은 회원가입이 없고, 사진과 신체 정보는 기기 밖으로 보내지 않습니다. 이 방침은 앱이 어떤 정보를 어디에서 처리하는지 알려 드립니다.</p>
+<p>코지샌드(이하 "운영자")는 LOOKOUT 앱(이하 "앱")을 이용하는 분의 개인정보를 「개인정보 보호법」 등 관계 법령에 따라 처리합니다. 이 방침은 앱이 어떤 정보를 어디에서, 왜, 얼마 동안 처리하는지와 이용자가 그 처리를 거부하거나 멈추게 하는 방법을 알려 드립니다.</p>
 
-<h2>1. 기기 안에서만 처리하는 정보 (수집하지 않음)</h2>
+<div class="box">
+<p><strong>한눈에 보기</strong></p>
+<ul>
+  <li><strong>회원가입이 없고, 운영자는 이용자 정보를 저장하는 서버를 운영하지 않습니다.</strong></li>
+  <li><strong>사진과 신체 정보</strong>(전신 사진, 옷 사진, 키·몸무게, 체형·치수·얼굴형·피부톤 분석 결과)는 이용자의 기기 안에서만 처리하는 온디바이스 방식입니다. 기기 밖으로 보내지 않고, 광고 회사에도 넘기지 않으며, 운영자도 볼 수 없습니다.</li>
+  <li><strong>날씨</strong>를 받기 위해 위치를 약 5km 칸의 기상청 격자 번호로 바꿔 기상청 날씨 API(공공데이터포털)에 보냅니다. 국외로 보내지 않습니다.</li>
+  <li><strong>Android 앱에는 광고가 나옵니다.</strong> 앱에 들어 있는 광고 회사의 프로그램(SDK)이 광고 ID, IP 주소, 기기 정보, 광고를 보고 누른 기록 등을 직접 수집해 국외로 보냅니다(5절). 앱 설정에서 맞춤형 광고를 끌 수 있고, 광고 ID는 휴대폰 설정에서 삭제할 수 있습니다(7절).</li>
+  <li><strong>광고 제거 구독</strong>의 결제는 Google이 처리합니다. 운영자는 카드 번호 같은 결제 수단 정보를 받지 않습니다(4절).</li>
+  <li>iOS 앱에는 현재 광고와 유료 구독이 없습니다.</li>
+</ul>
+</div>
+
+<h2>1. 처리하는 개인정보와 목적, 보유 기간</h2>
+<div class="table"><table>
+<tr><th>구분</th><th>항목</th><th>목적</th><th>누가 어디서 처리하나</th><th>보유 기간</th></tr>
+<tr><td>날씨 조회</td><td>위치를 바꾼 기상청 격자 번호(약 5km 칸), 통신 과정의 IP 주소</td><td>현재 위치의 날씨를 받아 옷 추천에 사용</td><td>기상청 날씨 API(공공데이터포털, 국내)로 요청 — 3절</td><td>운영자는 보관하지 않음. 접속 기록은 공공데이터포털 운영기관의 정책에 따름</td></tr>
+<tr><td>광고 표시<br>(Android 앱)</td><td>5절 표의 항목(광고 ID, IP 주소와 그로 추정한 대략적 위치, 기기·앱 정보, 광고 반응 정보, 진단 정보 등)</td><td>광고 표시, 광고 성과 측정, 맞춤형 광고, 부정 클릭·사기 방지</td><td>광고 사업자가 앱 안의 SDK로 직접 수집(국외) — 5절</td><td>각 광고 사업자의 정책에 따름 — 5절</td></tr>
+<tr><td>광고 제거 구독<br>(Android 앱)</td><td>주문번호, 구매한 상품, 결제 금액·통화, 결제 국가·지역, 결제·갱신·해지·환불 일시 등 거래 정보</td><td>구독 제공, 결제·환불 처리, 법령상 거래 기록 보관, 분쟁 대응</td><td>Google이 결제를 처리하고 운영자는 Google Play Console에서 거래 정보를 확인 — 4절</td><td>5년(「전자상거래 등에서의 소비자보호에 관한 법률」)</td></tr>
+<tr><td>문의</td><td>이메일 주소, 문의 내용, 이용자가 적어 보낸 기기·앱 정보와 주문번호</td><td>문의 답변, 결제·환불 등 불만·분쟁 처리</td><td>운영자(메일 수신·보관은 Google Workspace, 국외 이전) — 5절</td><td>처리를 마친 뒤 1년. 다만 결제·환불 등 소비자 불만·분쟁 처리 기록은 3년</td></tr>
+<tr><td>연령 신호<br>(미국 등 법이 요구하는 지역)</td><td>앱스토어가 알려 주는 연령 구간과 보호자 동의 여부</td><td>연령에 맞는 기능 제공(법령 준수)</td><td>기기 안에서만 판단에 사용</td><td>저장하지 않음(판단 후 바로 버림)</td></tr>
+<tr><td>앱 품질 통계</td><td>앱 비정상 종료·응답 없음 등 통계와 기기 모델·운영체제 버전</td><td>오류 수정과 품질 개선</td><td>Google Play(Android)·App Store(iOS)가 이용자의 기기 설정(진단 정보 공유 동의)에 따라 수집해 운영자에게 통계 형태로 제공</td><td>각 스토어의 정책에 따름</td></tr>
+</table></div>
+<p class="muted">처리 근거: 날씨 조회와 구독은 이용자가 요청한 서비스의 제공(계약의 이행, 법 제15조제1항제4호), 거래 기록 보관은 법령상 의무(제15조제1항제2호), 문의 처리는 이용자의 요청, 광고는 6절에 적은 대로 광고 사업자가 직접 수집합니다.</p>
+
+<h2>2. 기기 안에서만 처리하는 정보 (운영자가 수집하지 않음)</h2>
 <ul>
   <li>전신 사진, 옷 사진(내 옷장)</li>
   <li>키·몸무게 등 입력한 신체 정보, 사진에서 분석한 체형·치수·얼굴형·피부톤</li>
   <li>성별 표시·좋아하는 스타일 등 설정, 고른 코디 기록, 직접 고른 체형(또는 "선택 안 함"), 추천 옷에 대한 "별로예요" 반응</li>
-  <li>마지막으로 받은 날씨와 그때의 대략적인 좌표·지역 이름(홈 화면 위젯과 아침 알림에 쓰기 위해)</li>
+  <li>마지막으로 받은 날씨와 그때의 대략적인 좌표·지역 이름(홈 화면 위젯과 아침 알림에 사용)</li>
+  <li>광고 제거 구독 중인지 여부(광고를 바로 숨기기 위한 표시값)</li>
 </ul>
-<p>이 정보는 사용자의 기기 안에서만 저장·분석하며 운영자를 포함해 누구에게도 보내지 않습니다. 이 정보는 Android와 iOS 모두 기기 백업(클라우드 백업)에서도 제외됩니다. 앱을 삭제하면 함께 지워집니다.</p>
+<p>위 정보는 단말기 안에서 직접 처리하는 온디바이스 방식으로 처리하며, 외부 서버로 전송하지 않습니다. 앱은 이 정보를 광고 SDK에 넘기지 않습니다. 사진과 신체 정보는 Android와 iOS 모두 기기 백업(클라우드 백업)에서 제외됩니다. 앱을 삭제하거나 앱 데이터를 지우면 즉시 삭제되며, 운영자는 이를 복구할 수 없습니다.</p>
+<p>얼굴 분석은 어울리는 옷의 모양과 색을 고르는 데만 쓰며, 특정 개인을 알아보는 데 쓰지 않습니다. 따라서 운영자는 생체인식정보 등 민감정보를 처리하지 않습니다.</p>
 
-<h2>2. 기기 밖(국외)으로 보내는 정보</h2>
-<p>날씨를 불러올 때만 정보가 기기 밖(국외)으로 전송됩니다. 운영자가 Open-Meteo에 맡긴 처리 위탁(국외 이전)이며, 운영자는 이 정보를 따로 받거나 보관하지 않습니다. 이 경우 말고는 앱 이용 정보를 제3자에게 제공하거나 위탁·국외 이전하지 않습니다. 문의 이메일의 위탁·국외 이전은 10절에 따로 적습니다.</p>
+<h2>3. 위치정보</h2>
 <ul>
-  <li>보내는 곳: OpenMeteo GmbH (open-meteo.com, info@open-meteo.com, Hintere Schilligmatte 6, 6463 Bürglen (UR), Switzerland)</li>
-  <li>국가: 스위스 (회사 소재지, 서버 위치는 공개되어 있지 않음)</li>
-  <li>보내는 때·방법: 날씨를 불러올 때마다 HTTPS로 전송</li>
-  <li>보내는 항목: 대략적인 위치 좌표(소수점 둘째 자리, 약 1km 단위), 통신 과정의 IP 주소</li>
-  <li>이용 목적: 현재 위치의 날씨 조회</li>
-  <li>보유·이용 기간: Open-Meteo 약관에 따라 서버 기록은 90일 후 삭제</li>
-  <li>거부 방법과 영향: 위치 권한을 허용하지 않으면 전송되지 않으며, 현재 위치 날씨에 맞춘 추천을 받을 수 없습니다.</li>
-</ul>
-<p class="muted">지역 이름(예: "서울특별시 중구")을 표시하기 위해 기기 운영체제의 위치 이름 변환 기능(Android의 Geocoder, iOS의 위치 서비스)이 좌표를 처리할 수 있습니다. 이때도 약 1km 단위로 줄인 좌표만 넘기며, 이 처리는 각 운영체제 제공자의 개인정보 정책을 따릅니다.</p>
-
-<p class="muted">미국 등 법이 요구하는 지역에서는, 앱이 앱스토어로부터 연령 구간과 보호자 동의 여부를 받아 연령에 맞는 기능 제공에만 쓰며, 저장하거나 기기 밖으로 보내지 않습니다. 그 밖의 지역 기기에서는 묻지 않습니다.</p>
-
-<h2>3. 권한</h2>
-<ul>
-  <li>카메라: 전신 사진과 옷 사진을 찍을 때 사용합니다.</li>
-  <li>위치: 대략적 위치(약 1km)만 요청하며 날씨 조회에만 사용합니다. 마지막 조회 결과만 기기 안에 남고 기기 밖에는 저장하지 않습니다.</li>
-  <li>알림: 아침 코디 알림에 사용합니다. 알림은 기기 안에서 만들어지며 서버를 거치지 않습니다.</li>
-</ul>
-<p>모든 권한은 거부해도 앱을 사용할 수 있으며, 휴대폰 설정에서 언제든 바꿀 수 있습니다.</p>
-
-<h2>4. 처리 근거</h2>
-<ul>
-  <li>위치 → 날씨 조회: 사용자가 요청한 날씨 기반 추천 기능의 제공(계약 이행)</li>
-  <li>문의 이메일: 문의에 답하기 위한 처리(사용자의 요청)</li>
+  <li>앱은 대략적인 위치 권한만 요청하며(Android: 대략적 위치, iOS: 약 1km 정확도), 정밀 위치 권한은 요청하지 않습니다.</li>
+  <li>앱은 좌표를 약 1km 단위로 줄여 날씨 조회와 지역 이름 표시에만 씁니다. 날씨는 이 좌표를 다시 약 5km 칸의 기상청 격자 번호로 바꿔 그 번호만 기상청 날씨 API(공공데이터포털)에 보내 받습니다. 앱은 위치에 광고 ID 등 이용자나 기기를 알아볼 수 있는 값을 붙여 보내지 않습니다.</li>
+  <li>아침 알림이나 홈 화면 위젯을 켜 두면, 매일 아침 기기에 남아 있는 마지막 좌표로 날씨를 다시 받아 옵니다. 이때 새로 위치를 읽지는 않습니다.</li>
+  <li>지역 이름(예: "서울특별시 중구")을 표시하려고 기기 운영체제의 위치 이름 변환 기능(Android의 Geocoder, iOS의 위치 서비스)이 줄인 좌표를 처리할 수 있으며, 이 처리는 각 운영체제 제공자의 정책을 따릅니다.</li>
+  <li>앱은 위치 정보를 광고 SDK에 넘기지 않습니다. 광고 사업자는 IP 주소로 대략적인 위치(도시 수준)를 추정할 수 있습니다(5절).</li>
 </ul>
 
-<h2>5. 자동 수집 장치</h2>
-<p>앱은 광고, 광고 식별자, 분석 도구, 쿠키, 사용자 추적을 사용하지 않습니다.</p>
+<h2>4. 광고 제거 구독의 결제</h2>
+<p>Android 앱의 광고 제거 구독은 Google Play 결제로만 판매합니다. 결제 수단(카드 번호 등)과 결제자 정보는 Google이 「Google Payments 개인정보처리방침」에 따라 처리하며 운영자에게 전달되지 않습니다. 운영자는 1절 표의 거래 정보만 Google Play Console에서 확인하고, 법령이 정한 기간 동안 보관합니다. 결제 처리를 위해 Google로 정보가 이전되는 사항은 5절에 적습니다.</p>
 
-<h2>6. 만 14세 미만 아동</h2>
-<p>앱은 회원가입과 개인정보 수집이 없으며, 만 14세 미만 아동의 개인정보를 따로 수집하지 않습니다.</p>
+<h2>5. 처리 위탁과 국외 이전, 제3자의 정보 수집</h2>
 
-<h2>7. 정보의 파기</h2>
-<p>기기 안의 정보는 앱을 삭제하거나 휴대폰 설정에서 앱 데이터를 지우면 즉시 삭제됩니다. 국외로 전송된 정보는 위 표의 보유 기간에 따라 각 회사의 정책대로 삭제됩니다.</p>
+<h3>5-1. 처리 위탁(국외 이전 포함)</h3>
+<p>운영자는 아래 업무를 맡기며, 위탁받는 자가 법령과 계약에 따라 정보를 안전하게 처리하도록 관리합니다. 아래 이전은 서비스 제공 계약의 이행에 필요한 처리 위탁·보관으로, 이 방침에 공개하는 방식으로 이루어집니다(법 제28조의8제1항제3호).</p>
+<div class="table"><table>
+<tr><th>위탁받는 자(연락처)</th><th>국가</th><th>업무</th><th>이전 항목</th><th>시기·방법</th><th>보유 기간</th></tr>
+<tr><td>Google LLC (googlekrsupport@google.com) — 국내대리인 구글코리아 유한회사, 서울특별시 강남구 테헤란로 152, 22층, 02-722-7778</td><td>미국</td><td>구독 결제 처리, 앱 배포·품질 통계, 문의 메일 수신·보관(Google Workspace)</td><td>1절의 거래 정보, 앱 품질 통계, 문의 이메일 주소와 내용</td><td>결제할 때, 앱을 쓸 때, 메일을 보낼 때 네트워크로 전송</td><td>거래 정보 5년, 문의 1절과 같음, 그 밖에는 Google 정책에 따름</td></tr>
+<tr><td>Digital Turbine (IL) Ltd. — DT Exchange (privacy@digitalturbine.com)</td><td>이스라엘(Google Cloud에 보관)</td><td>광고 경매·표시(운영자를 위한 처리자)</td><td>광고 ID, IP 주소와 그로 추정한 대략적 위치, 기기·앱 정보, 광고 반응 정보</td><td>광고를 요청·표시할 때 앱 안의 SDK가 전송</td><td>최대 30일</td></tr>
+</table></div>
+<p class="muted">거부 방법과 영향: 이메일 문의를 하지 않으면 문의 정보는 전송되지 않습니다. 구독 결제는 Google Play로만 할 수 있으며, 결제하지 않으면 전송되지 않습니다. 광고 관련 거부 방법은 7절과 같습니다.</p>
 
-<h2>8. 이용자의 권리와 행사 방법</h2>
-<p>이용자는 자신의 개인정보에 대해 열람·정정·삭제·처리정지를 요구할 권리가 있습니다. 운영자는 이용자의 정보를 서버에 보관하지 않으므로, 기기 안의 정보는 앱 안에서 고치거나(설정·내 옷장) 앱 데이터를 지워 직접 행사할 수 있습니다. 국외로 전송된 정보에 대한 요청이나 그 밖의 문의는 아래 이메일로 보내 주시면 지체 없이 답하고 필요한 조치를 돕겠습니다. 유럽경제지역·영국 이용자는 거주 국가의 개인정보 감독기관에 민원을 제기할 수도 있습니다.</p>
-
-<h2>9. 안전성 확보 조치</h2>
+<h3>5-2. 광고 사업자가 앱 안의 SDK로 직접 수집하는 정보 (Android 앱)</h3>
+<p>Android 앱은 Google AdMob과, AdMob을 통해 광고 경매(입찰)에 참여하는 아래 광고 사업자의 SDK를 포함합니다. 광고를 불러오고 보여 주는 동안 각 SDK가 아래 정보를 해당 사업자의 서버(국외)로 직접 보냅니다. 각 사업자는 자신의 개인정보처리방침에 따라 그 정보를 처리하며, 운영자는 이 정보를 받거나 보관하지 않습니다.</p>
 <ul>
-  <li>사진·신체 정보는 기기 안에서만 처리하고 백업에서 제외합니다.</li>
+  <li><strong>공통 수집 항목</strong>: 광고 ID(Google 광고 ID)와 앱 세트 ID, IP 주소와 그로 추정한 대략적 위치(도시 수준), 기기 정보(제조사, 모델, 운영체제와 버전, 언어, 시간대, 통신사, 네트워크 종류, 화면 크기), 앱 정보(앱 이름, 버전), 광고 반응 정보(노출, 클릭, 동영상 시청, 설치 등), 진단 정보(광고 로딩 오류, 성능), Android의 광고 관련 시스템 기능(관심 주제, 광고 성과 측정) 신호</li>
+  <li><strong>수집 시기·방법</strong>: 앱을 켜서 광고 SDK가 시작될 때와 광고를 요청·표시·클릭할 때 HTTPS로 자동 전송</li>
+  <li><strong>목적</strong>: 광고 표시와 경매, 광고 성과 측정, 이용자의 관심사에 맞춘 맞춤형 광고, 부정 클릭·광고 사기 방지</li>
+</ul>
+<div class="table"><table>
+<tr><th>받는 자(연락처)</th><th>국가(보관 위치)</th><th>사업자가 밝힌 추가 항목</th><th>보유 기간(사업자 정책)</th><th>개인정보처리방침</th></tr>
+<tr><td>Google LLC — AdMob (googlekrsupport@google.com) · 국내대리인 구글코리아 유한회사(02-722-7778)</td><td>미국</td><td>로그인한 계정 관련 식별자(해당하는 경우)</td><td>광고 서버 기록의 IP 일부는 9개월, 쿠키 정보는 18개월 뒤 익명화</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+<tr><td>Meta Platforms, Inc. — Audience Network (help.meta.com/support/privacy) · 국내대리인 메타커뮤니케이션에이전트 유한회사(02-732-2947, korealocalagent@support.facebook.com)</td><td>미국(미국·아일랜드·덴마크·스웨덴 등)</td><td>—</td><td>목적 달성 시까지</td><td><a href="https://www.facebook.com/privacy/policy/">facebook.com/privacy/policy</a></td></tr>
+<tr><td>AppLovin Corporation (dataprotection@applovin.com)</td><td>미국</td><td>—</td><td>통상 최대 2년</td><td><a href="https://legal.applovin.com/privacy/">legal.applovin.com/privacy</a></td></tr>
+<tr><td>Bytedance Pte. Ltd. — Pangle (pangle_support@bytedance.com)</td><td>싱가포르(미국·싱가포르 서버)</td><td>Pangle 기기 ID, 이동통신 국가·사업자 코드</td><td>목적 달성 시까지</td><td><a href="https://www.pangleglobal.com/privacy/enduser-en">pangleglobal.com/privacy/enduser-en</a></td></tr>
+<tr><td>Unity Technologies S.F. — Unity Ads, ironSource(LevelPlay) (DPO@unity3d.com)</td><td>미국(이스라엘 등 포함)</td><td>앱 이용 시간</td><td>목적 달성 시까지</td><td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></td></tr>
+<tr><td>Liftoff Mobile, Inc. — Liftoff Monetize(Vungle) (DPO@liftoff.io)</td><td>미국(미국·싱가포르·일본·독일 데이터센터)</td><td>인터넷 서비스 제공자, 일반적인 위치</td><td>가명 형태로 30일 보관 후 운영 데이터에서 삭제</td><td><a href="https://liftoff.ai/privacy-policy/">liftoff.ai/privacy-policy</a></td></tr>
+<tr><td>Mintegral International Limited 등 Mintegral 그룹 (privacy@mintegral.com)</td><td>홍콩·싱가포르·미국</td><td>Android ID 등 기기 식별자</td><td>최대 2년</td><td><a href="https://www.mintegral.com/en/privacy">mintegral.com/en/privacy</a></td></tr>
+<tr><td>LoopMe Ltd / Chartboost LLC — Chartboost (privacy@loopme.com)</td><td>영국·미국(네덜란드 서버)</td><td>—</td><td>이벤트 정보 13개월, 그 밖의 정보 최대 365일</td><td><a href="https://docs.chartboost.com/en/legal/privacy-policy/">docs.chartboost.com/en/legal/privacy-policy</a></td></tr>
+<tr><td>Moloco, Inc. 등 Moloco 그룹 (privacy@moloco.com)</td><td>미국</td><td>—</td><td>목적 달성 시까지</td><td><a href="https://www.moloco.com/terms-and-policies/advertising-privacy-notice">moloco.com/terms-and-policies/advertising-privacy-notice</a></td></tr>
+</table></div>
+<p class="muted">광고 경매에 실제로 참여하는 사업자는 운영자의 설정에 따라 이 중 일부일 수 있습니다. 사업자를 추가하거나 빼면 이 표를 고칩니다.</p>
+
+<h2>6. 행태정보(맞춤형 광고)의 수집·이용·제공과 거부</h2>
+<ul>
+  <li><strong>수집하는 행태정보</strong>: 광고 ID에 연결된 앱 이용 기록과 광고 반응 정보(어떤 광고를 보고 눌렀는지, 어떤 앱을 설치했는지 등)</li>
+  <li><strong>수집 방법</strong>: 5-2절의 광고 사업자가 앱 안의 SDK로 자동 수집</li>
+  <li><strong>목적</strong>: 이용자의 관심사에 맞춘 광고와 광고 성과 측정</li>
+  <li><strong>보유 기간·제공받는 자</strong>: 5-2절 표와 같음</li>
+  <li><strong>운영자의 처리</strong>: 운영자는 행태정보를 받거나 보관하지 않으며, 이를 이용자의 사진·신체 정보와 결합하지 않습니다.</li>
+  <li><strong>거부 방법</strong>: 앱 설정 → 광고 → 맞춤형 광고 "끄기" 등 7절을 보세요.</li>
+</ul>
+
+<h2>7. 광고와 자동 수집 장치를 거부하는 방법</h2>
+<p>앱은 쿠키를 직접 쓰지 않지만, 광고 SDK는 광고 ID와 광고 화면 안의 쿠키·저장소 같은 자동 수집 장치를 씁니다. 다음 방법으로 거부하거나 줄일 수 있습니다.</p>
+<ul>
+  <li><strong>앱에서 맞춤형 광고 끄기</strong>: 앱의 설정 → 광고 → 맞춤형 광고 "끄기". 끄면 앱은 5-2절의 다른 광고 사업자에게 광고를 요청하지 않고 Google에 비맞춤형 광고만 요청하며, 그 뒤 앱을 켤 때는 다른 광고 사업자의 SDK를 시작하지 않습니다. 광고 수는 줄지 않습니다. 비맞춤형 광고에도 Google은 광고 ID, IP 주소 등을 광고 빈도 제한, 성과 집계, 부정 클릭 방지에 쓸 수 있습니다.</li>
+  <li><strong>광고 ID 삭제·재설정</strong>: Android 휴대폰의 설정 → 개인정보 보호(또는 Google) → 광고 → "광고 ID 삭제" 또는 "광고 ID 재설정". 광고 ID를 삭제하면 광고 사업자가 광고 ID로 맞춤형 광고를 할 수 없습니다. 광고는 계속 나오지만 관심사와 관계없는 광고일 수 있습니다.</li>
+  <li><strong>Google 맞춤 광고 끄기</strong>: <a href="https://adssettings.google.com">adssettings.google.com</a>(내 광고 센터)</li>
+  <li><strong>각 광고 사업자에게 거부·삭제 요청</strong>: 5-2절 표의 연락처와 개인정보처리방침. AppLovin(<a href="https://applovin.com/en/privacy-data-request">요청 양식</a>), Unity·ironSource(<a href="https://unity.com/legal/do-not-sell-my-personal-information">거부 페이지</a>), Liftoff(<a href="https://liftoff.ai/opt-out/">거부 페이지</a>), Mintegral(<a href="https://www.mintegral.com/en/opt-out">거부 페이지</a>), Chartboost(<a href="https://legal.loopme.com/privacy-center/loopme-opt-out">거부 페이지</a>), Moloco(<a href="https://www.moloco.com/terms-and-policies/privacy-portal">요청 페이지</a>), Meta(<a href="https://help.meta.com/support/privacy">요청 페이지</a>), Pangle(위 이메일)</li>
+  <li><strong>광고 제거 구독</strong>: 구독이 확인된 상태로 앱을 켜면 앱은 광고 SDK를 시작하지 않고 광고를 요청하지 않습니다. 구독을 처음 확인하기 전까지는 광고 SDK가 동작할 수 있습니다.</li>
+  <li>유럽경제지역·영국 등 법이 요구하는 지역에서는 앱을 처음 켤 때 Google의 동의 창이 나타나며, 거기서 동의하지 않거나 바꿀 수 있습니다.</li>
+</ul>
+
+<h2>8. 만 14세 미만 아동</h2>
+<p>앱은 만 14세 미만 아동을 대상으로 하지 않습니다. 운영자는 만 14세 미만 아동의 개인정보를 알고서 수집하지 않습니다. 만 14세 미만 아동이 이메일 문의 등으로 운영자에게 개인정보를 보낸 사실을 알게 되면 법정대리인의 동의를 확인할 수 없는 한 지체 없이 파기합니다.</p>
+
+<h2>9. 정보의 파기</h2>
+<ul>
+  <li>기기 안의 정보: 앱을 삭제하거나 휴대폰 설정에서 앱 데이터를 지우면 즉시 삭제됩니다. 내 옷장과 설정 화면에서 항목별로 지울 수도 있습니다.</li>
+  <li>운영자가 보관하는 정보(문의 메일, 거래 정보): 보유 기간이 끝나거나 목적을 이루면 지체 없이 삭제하며, 전자 파일은 되살릴 수 없는 방법으로 지웁니다. 다만 다음은 법령에 따라 보관합니다.
+    <ul>
+      <li>계약 또는 청약철회 등에 관한 기록, 대금결제 및 재화 등의 공급에 관한 기록: 5년(「전자상거래 등에서의 소비자보호에 관한 법률」 제6조, 시행령 제6조)</li>
+      <li>소비자의 불만 또는 분쟁처리에 관한 기록: 3년(같은 법)</li>
+    </ul>
+  </li>
+  <li>국외로 전송되거나 광고 사업자가 수집한 정보는 5절의 보유 기간에 따라 각 회사의 정책대로 삭제됩니다.</li>
+</ul>
+
+<h2>10. 이용자와 법정대리인의 권리와 행사 방법</h2>
+<p>이용자(만 14세 미만 아동의 경우 법정대리인)는 언제든 자신의 개인정보에 대해 열람, 정정·삭제, 처리정지, 동의 철회를 요구할 수 있습니다.</p>
+<ul>
+  <li>기기 안의 정보는 앱 안(설정, 내 옷장)에서 직접 고치거나 지울 수 있고, 앱 데이터를 지우면 모두 삭제됩니다.</li>
+  <li>광고 사업자가 수집한 정보는 7절의 방법으로 각 사업자에게 직접 요구할 수 있습니다.</li>
+  <li>운영자가 보관하는 정보(문의 메일, 거래 정보)에 대한 요구나 그 밖의 요청은 12절의 이메일로 보내 주세요. 대리인을 통해서도 요구할 수 있으며, 이때는 위임 사실을 확인할 수 있는 자료를 함께 보내 주세요. 운영자는 법령이 정한 기간 안에 조치하고 결과를 알려 드립니다. 법령에 따라 보관해야 하는 정보는 그 기간 동안 삭제가 제한될 수 있으며, 그 이유를 알려 드립니다.</li>
+  <li>유럽경제지역·영국 이용자는 거주 국가의 개인정보 감독기관에 민원을 제기할 수도 있습니다.</li>
+</ul>
+
+<h2>11. 안전성 확보 조치</h2>
+<ul>
+  <li>사진·신체 정보는 기기 안에서만 처리하고 백업에서 제외합니다. 이 정보를 광고 SDK에 넘기지 않습니다.</li>
   <li>기기 밖으로 보내는 모든 통신은 HTTPS로 암호화합니다.</li>
-  <li>기기 밖으로 보내는 위치는 약 1km 단위로 줄입니다.</li>
+  <li>기기 밖으로 보내는 위치는 약 1km 단위로 줄이고(기상청에는 약 5km 칸의 격자 번호만 보냄) 식별값을 붙이지 않습니다.</li>
+  <li>운영자가 보관하는 문의 메일과 거래 정보는 접근 권한이 있는 사람만 볼 수 있도록 관리합니다.</li>
 </ul>
 
-<h2>10. 개인정보 보호책임자와 문의</h2>
+<h2>12. 개인정보 보호책임자와 문의, 권익침해 구제</h2>
 <p>운영자: 코지샌드<br>개인정보 보호책임자: Sewon Lee<br>이메일: <a href="mailto:support@cozysand.com">support@cozysand.com</a></p>
-<p>문의하실 때 보내 주신 이메일 주소와 문의 내용은 답변에만 쓰고, 처리를 마친 뒤 1년 동안 보관한 다음 지웁니다. 문의 메일의 수신·보관은 아래와 같이 위탁하며, 이는 국외 이전에 해당합니다.</p>
+<p>개인정보 침해에 대한 상담이나 신고는 아래 기관에도 하실 수 있습니다.</p>
 <ul>
-  <li>위탁받는 자(이전받는 자): Google LLC (Google Workspace), 연락처: Google 개인정보처리방침의 문의 안내(<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>)</li>
-  <li>국가: 미국 / 시기·방법: 이용자가 메일을 보낼 때 네트워크로 전송</li>
-  <li>항목: 이메일 주소, 문의 내용(이용자가 적은 내용) / 목적: 문의 답변</li>
-  <li>보유 기간: 처리를 마친 뒤 1년 / 거부 방법: 이메일 문의를 하지 않으면 됩니다(앱 사용에는 영향 없음).</li>
+  <li>개인정보침해신고센터: privacy.kisa.or.kr, 국번 없이 118</li>
+  <li>개인정보분쟁조정위원회: kopico.go.kr, 1833-6972</li>
+  <li>대검찰청: spo.go.kr, 국번 없이 1301</li>
+  <li>경찰청: ecrm.police.go.kr, 국번 없이 182</li>
 </ul>
-<p>개인정보 침해에 대한 상담은 개인정보침해신고센터(privacy.kisa.or.kr, 국번 없이 118), 개인정보분쟁조정위원회(kopico.go.kr, 1833-6972)에도 하실 수 있습니다.</p>
 
-<h2>11. 출처 표시</h2>
-<p>날씨 데이터: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0). 앱에 들어 있는 룩·단품 옷 사진은 AI로 생성한 예시 이미지이며 실제 판매 상품이 아닙니다.</p>
+<h2>13. 출처 표시</h2>
+<p>날씨 데이터: 기상청 단기예보 조회서비스(<a href="https://www.data.go.kr/data/15084084/openapi.do">공공데이터포털</a>, 공공누리 제1유형 출처표시). 앱에 들어 있는 룩·단품 옷 사진은 AI로 생성한 예시 이미지이며 실제 판매 상품이 아닙니다.</p>
 
-<h2>12. 변경 이력</h2>
-<p>2026년 11월 10일 최초 시행. 방침이 바뀌면 이 페이지에 시행일과 함께 알립니다.</p>
+<h2>14. 방침의 변경</h2>
+<p>이 방침이 바뀌면 이 페이지에 바뀌는 내용과 시행일을 알립니다.</p>
+<ul>
+  <li>2026년 11월 10일: 최초 시행</li>
+  <li>2026년 12월 14일: Android 앱의 광고(AdMob과 입찰 광고 사업자), 광고 제거 구독, 협찬 상품, 위치정보·행태정보 항목 추가, 맞춤형 광고 끄기 추가, 날씨 제공자를 Open-Meteo에서 기상청으로 변경(위치의 국외 이전 없음)</li>
+</ul>
 
 <h2 lang="en">English summary</h2>
 <div lang="en">
-<p>Operator: Cozysand · Privacy officer: Sewon Lee · Contact: <a href="mailto:support@cozysand.com">support@cozysand.com</a> · Effective: November 10, 2026. The Korean text above prevails.</p>
+<p>Operator: Cozysand · Privacy officer: Sewon Lee · Contact: <a href="mailto:support@cozysand.com">support@cozysand.com</a> · Effective: December 14, 2026. The Korean text above prevails.</p>
 <ul>
-  <li><strong>Stays on your device:</strong> full-body and clothing photos, body measurements and the analysis of body shape, face shape and skin tone, your settings, outfit history, your body-shape choice and "not for me" reactions, and the last weather result (with approximate coordinates and place name) used by the widget and morning notification. None of this is sent to us or anyone else, and it is excluded from device backups.</li>
-  <li><strong>Weather:</strong> to get your local weather, the app sends approximate coordinates (rounded to about 1 km) and, as part of the connection, your IP address over HTTPS to Open-Meteo (OpenMeteo GmbH, Switzerland), which deletes its server logs after 90 days. If you do not grant location permission, nothing is sent and local-weather recommendations are unavailable.</li>
-  <li>Where required by law (e.g., in some U.S. states), the app receives your age range and parental-consent status from the app store and uses it only to provide age-appropriate features. It is not stored or sent off the device, and devices elsewhere are not asked.</li>
-  <li>No accounts, ads, advertising IDs, analytics, cookies or tracking.</li>
-  <li>To access, correct or delete data, use the app (Settings, My closet) or clear the app's data; for anything else, email us. Inquiry emails are used only to reply, kept for one year after we finish handling them, and are received and stored by Google LLC (Google Workspace, USA).</li>
+  <li><strong>Stays on your device:</strong> full-body and clothing photos, body measurements and the analysis of body shape, face shape and skin tone, your settings, outfit history and reactions, the last weather result, and whether you subscribe to Remove Ads. None of this is sent to us, to ad networks or anyone else, and photos and body data are excluded from device backups.</li>
+  <li><strong>Weather:</strong> your location is converted on the device into a Korea Meteorological Administration grid cell (about 5 km), and only that cell number (with your IP address, as part of the connection) is sent over HTTPS to the KMA weather API on the Korean Public Data Portal. Nothing is sent abroad for weather. Morning notifications and the widget re-use the last saved location.</li>
+  <li><strong>Ads (Android app):</strong> the app includes SDKs from Google AdMob and its bidding partners (Meta Audience Network, AppLovin, Pangle, Unity Ads/ironSource, Liftoff, Mintegral, DT Exchange, Chartboost, Moloco). They collect your advertising ID, IP address and IP-based approximate location, device and app information, ad interactions and diagnostics, and send them abroad for ad delivery, measurement, personalized ads and fraud prevention. We do not receive or keep this data. You can turn off personalized ads in the app (Settings → Ads), after which the app requests only non-personalized Google ads and no longer requests ads from the other networks; delete or reset your advertising ID in Android settings; use the opt-out links above; or subscribe to Remove Ads, after which the app does not start the ad SDKs.</li>
+  <li><strong>Remove Ads subscription (Android):</strong> payments are processed by Google; we only see order details (order ID, product, amount, country, dates) in Google Play Console and keep them for 5 years as required by Korean e-commerce law.</li>
+  <li>Not directed to children under 14. Where required by law (e.g., some U.S. states), the app receives your age range from the app store and uses it only to provide age-appropriate features, without storing it.</li>
+  <li>Inquiry emails are used only to reply, kept for one year after handling (three years for payment disputes), and stored by Google LLC (Google Workspace, USA). The iOS app currently shows no ads and has no subscription.</li>
 </ul>
-<p>Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0). The outfit photos bundled in the app are AI-generated sample images, not products for sale.</p>
 </div>
 
 <p class="muted"><a href="terms.html">이용약관</a> · <a href="support.html">LOOKOUT 지원</a></p>
